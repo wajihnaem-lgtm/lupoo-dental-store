@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="لوبو — متجر أدوات ومستلزمات طب الأسنان: أدوات فحص وجراحة وتعقيم ومعدات فحص.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="لوبو | أدوات طب الأسنان">
+    <meta property="og:description" content="أدوات أسنان تقدر تعتمد عليها، في مكان واحد.">
+    <meta property="og:url" content="https://wajihnaem-lgtm.github.io/Loupoo_stor-project/">
+    <meta property="og:image" content="https://wajihnaem-lgtm.github.io/Loupoo_stor-project/static/images/mirror.jpg">
+    <title>لوبو | أدوات طب الأسنان</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%230d9488' d='M12 2C9 2 7 3.5 5.5 3.5C4 3.5 3 4.8 3 6.8C3 9 4 11 4.5 13.5C5 16 5.5 20.5 7.3 21.5C8.5 22.2 9 19.5 9.3 17.8C9.6 16.2 10.2 15 12 15C13.8 15 14.4 16.2 14.7 17.8C15 19.5 15.5 22.2 16.7 21.5C18.5 20.5 19 16 19.5 13.5C20 11 21 9 21 6.8C21 4.8 20 3.5 18.5 3.5C17 3.5 15 2 12 2Z'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="navbar__inner">
+            <a href="#top" class="navbar__logo">LOUPOO</a>
+            <nav class="navbar__links" aria-label="التنقل الرئيسي">
+                <a href="#shop">منتجاتنا</a>
+                <a href="#about-us">نبذة عنا</a>
+                <a href="#contact">تواصل معانا</a>
+            </nav>
+            <button class="cart-btn" id="cart-btn" aria-haspopup="true">السلة <span class="cart-btn__count" id="cart-count">0</span></button>
+        </div>
+    </header>
+
+    <section class="hero" id="top">
+        <p class="hero__eyebrow">أدوات طبية أصلية · جودة موثوقة</p>
+        <h1 class="hero__title">أدوات أسنان <em>تقدر تعتمد عليها.</em></h1>
+        <p class="hero__text">كل الأدوات اللي محتاجها عيادتك، في مكان واحد.</p>
+        <a href="#shop" class="hero__cta">تصفح المنتجات ↓</a>
+    </section>
+
+    <main>
+    <section class="section" id="shop">
+        <p class="section__eyebrow">المتجر</p>
+        <h2 class="section__title">منتجاتنا</h2>
+        <div class="shop-controls">
+            <label class="sr-only" for="search-input">ابحث عن منتج</label>
+            <input type="search" id="search-input" class="search-input" placeholder="دور على منتج...">
+            <div class="filters" id="filters">
+                <button class="filter-btn is-active" data-filter="all">الكل</button>
+                <button class="filter-btn" data-filter="فحص">فحص</button>
+                <button class="filter-btn" data-filter="جراحة">جراحة</button>
+                <button class="filter-btn" data-filter="تعقيم">تعقيم</button>
+                <button class="filter-btn" data-filter="معدات فحص">معدات فحص</button>
+            </div>
+        </div>
+        <div class="products-grid" id="products-grid">
+            <article class="product-card" data-category="فحص" data-name="مرآة فحص طبية مقاس صغير">
+                <div class="product-card__image"><img src="static/images/mirror.jpg" alt="مرآة فحص طبية مقاس صغير" loading="lazy"></div>
+                <div class="product-card__body">
+                    <span class="product-card__category">فحص</span>
+                    <h3 class="product-card__name">مرآة فحص طبية مقاس صغير</h3>
+                    <p class="product-card__desc">مرآة فحص أسنان بمقبض مريح لرؤية واضحة داخل الفم.</p>
+                    <p class="product-card__price">450 جنيه</p>
+                    <button class="add-to-cart-btn" data-name="مرآة فحص طبية مقاس صغير" data-price="450">أضف للسلة</button>
+                </div>
+            </article>
+            <article class="product-card" data-category="جراحة" data-name="ملقط ستانلس ستيل للجراحة">
+                <div class="product-card__image"><img src="static/images/forceps.jpg" alt="ملقط ستانلس ستيل للجراحة" loading="lazy"></div>
+                <div class="product-card__body">
+                    <span class="product-card__category">جراحة</span>
+                    <h3 class="product-card__name">ملقط ستانلس ستيل للجراحة</h3>
+                    <p class="product-card__desc">ملقط جراحي من الستانلس ستيل، متين وسهل التعقيم.</p>
+                    <p class="product-card__price">120 جنيه</p>
+                    <button class="add-to-cart-btn" data-name="ملقط ستانلس ستيل للجراحة" data-price="120">أضف للسلة</button>
+                </div>
+            </article>
+            <article class="product-card" data-category="تعقيم" data-name="جهاز تعقيم أدوات بخار">
+                <div class="product-card__image"><img src="static/images/sterilizer.jpg" alt="جهاز تعقيم أدوات بخار" loading="lazy"></div>
+                <div class="product-card__body">
+                    <span class="product-card__category">تعقيم</span>
+                    <h3 class="product-card__name">جهاز تعقيم أدوات بخار</h3>
+                    <p class="product-card__desc">جهاز تعقيم بالبخار صغير مناسب لتعقيم أدوات العيادة اليومية.</p>
+                    <p class="product-card__price">850 جنيه</p>
+                    <button class="add-to-cart-btn" data-name="جهاز تعقيم أدوات بخار" data-price="850">أضف للسلة</button>
+                </div>
+            </article>
+            <article class="product-card" data-category="معدات فحص" data-name="عدسة تكبير لفحص تفاصيل الأسنان بدقة">
+                <div class="product-card__image"><img src="static/images/lens.jpg" alt="عدسة تكبير لفحص تفاصيل الأسنان بدقة" loading="lazy"></div>
+                <div class="product-card__body">
+                    <span class="product-card__category">معدات فحص</span>
+                    <h3 class="product-card__name">عدسة تكبير لفحص تفاصيل الأسنان بدقة</h3>
+                    <p class="product-card__desc">عدسة مكبرة لفحص تفاصيل الأسنان بدقة عالية.</p>
+                    <p class="product-card__price">11,000 جنيه</p>
+                    <button class="add-to-cart-btn" data-name="عدسة تكبير لفحص تفاصيل الأسنان بدقة" data-price="11000">أضف للسلة</button>
+                </div>
+            </article>
+        </div>
+        <p class="empty-state" id="empty-state">مفيش منتجات مطابقة للبحث.</p>
+    </section>
+
+    <section class="section about" id="about-us">
+        <p class="section__eyebrow">نبذة عنا</p>
+        <h2 class="section__title">عن لوبو</h2>
+        <p class="about__text">لوبو مشروع متجر إلكتروني لأدوات ومستلزمات طب الأسنان، بيجمع أدوات الفحص والجراحة والتعقيم ومعدات الفحص في مكان واحد، مع بحث وفلاتر وسلة شراء بسيطة. النسخة الكاملة مبنية بـFlask وSQLite، ودي نسخة العرض الحية منها.</p>
+    </section>
+    </main>
+
+    <footer class="footer" id="contact">
+        <p>لأي استفسار عن المشروع: <a href="https://www.linkedin.com/in/wajih-agwa-954177384/" target="_blank" rel="noopener noreferrer">تواصل على LinkedIn</a></p>
+        <p>© 2026 لوبو لأدوات طب الأسنان — مشروع من عمل وجيه نعيم</p>
+    </footer>
+
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <aside class="cart-drawer" id="cart-drawer" aria-label="سلة الشراء" aria-hidden="true">
+        <div class="cart-drawer__header">
+            <h2>السلة</h2>
+            <button class="cart-drawer__close" id="cart-close" aria-label="إغلاق السلة">✕</button>
+        </div>
+        <div class="cart-drawer__items" id="cart-items"></div>
+        <p class="cart-drawer__empty" id="cart-empty">السلة فاضية.</p>
+        <div class="cart-drawer__footer">
+            <label>الاسم <input type="text" id="customer-name" autocomplete="name" placeholder="اسمك"></label>
+            <label>رقم التليفون <input type="tel" id="customer-phone" autocomplete="tel" placeholder="01xxxxxxxxx"></label>
+            <div class="cart-drawer__total"><span>الإجمالي</span><span id="cart-total">0 جنيه</span></div>
+            <p class="checkout-message" id="checkout-message" role="status"></p>
+            <p class="demo-note">نسخة عرض تجريبية — الطلب هنا للتأكيد على الشاشة فقط ولا يتم إرساله.</p>
+            <button class="checkout-btn" id="checkout-btn">إتمام الطلب</button>
+        </div>
+    </aside>
+    <script src="static/script.js"></script>
+</body>
+</html>
